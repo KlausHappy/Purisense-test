@@ -136,7 +136,7 @@ class _AirScoreScreenState extends State<AirScoreScreen> {
                 child: Container(
                   margin: const EdgeInsets.symmetric(horizontal: 15),
                   decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(0.4),
+                    color: Colors.white.withValues(alpha: 0.4),
                     borderRadius: const BorderRadius.vertical(top: Radius.circular(50)),
                   ),
                   child: Column(
@@ -166,7 +166,7 @@ class _AirScoreScreenState extends State<AirScoreScreen> {
                               padding: const EdgeInsets.all(12),
                               decoration: BoxDecoration(
                                 shape: BoxShape.circle,
-                                color: isPowerOn ? Colors.transparent : Colors.grey.withOpacity(0.2),
+                                color: isPowerOn ? Colors.transparent : Colors.grey.withValues(alpha: 0.2),
                                 border: Border.all(
                                     color: isPowerOn ? const Color(0xFF004B87) : Colors.grey,
                                     width: 2
@@ -250,7 +250,7 @@ class _AirScoreScreenState extends State<AirScoreScreen> {
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(25),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.05), blurRadius: 10, offset: const Offset(0, 5))],
+        boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.05), blurRadius: 10, offset: const Offset(0, 5))],
       ),
       child: Column(
         children: [
@@ -271,10 +271,10 @@ class _AirScoreScreenState extends State<AirScoreScreen> {
           duration: const Duration(milliseconds: 200),
           padding: const EdgeInsets.symmetric(vertical: 12),
           decoration: BoxDecoration(
-            color: isActive ? const Color(0xFF004B87).withOpacity(0.1) : Colors.white.withOpacity(0.3),
+            color: isActive ? const Color(0xFF004B87).withValues(alpha: 0.1) : Colors.white.withValues(alpha: 0.3),
             borderRadius: BorderRadius.circular(15),
             border: Border.all(
-                color: isActive ? const Color(0xFF004B87) : const Color(0xFF004B87).withOpacity(0.5),
+                color: isActive ? const Color(0xFF004B87) : const Color(0xFF004B87).withValues(alpha: 0.5),
                 width: isActive ? 2 : 1.5
             ),
           ),
